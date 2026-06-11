@@ -1,0 +1,27 @@
+{
+  "patches": {
+    "pkg:npm/url-parse@1.4.3": {
+      "uuid": "f8828241-a5aa-4c94-a767-f9bb86427db9",
+      "exportedAt": "Tue, 03 Feb 2026 19:56:47 GMT",
+      "files": {
+        "package/index.js": {
+          "beforeHash": "e253ef6b062b593d7875954aeeac39aff58946c6f493886860c42b0deb4f9adb",
+          "afterHash": "131e06848967cb8639df76656c9e83e729ab9f1383d9544736d30a4b1bd0f692"
+        }
+      },
+      "vulnerabilities": {
+        "GHSA-hgjh-723h-mx2j": {
+          "cves": [
+            "CVE-2022-0686"
+          ],
+          "summary": "Authorization Bypass Through User-Controlled Key in url-parse",
+          "severity": "CRITICAL",
+          "description": "url-parse prior to version 1.5.8 is vulnerable to Authorization Bypass Through User-Controlled Key."
+        }
+      },
+      "description": "",
+      "license": "MIT",
+      "tier": "free"
+    }
+  }
+}
